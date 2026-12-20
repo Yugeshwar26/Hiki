@@ -415,14 +415,14 @@ if not st.session_state.unlocked:
 
 # 1. HERO SECTION
 st.markdown('<div class="eyebrow fade-in">December 22 • Happy Birthday</div>', unsafe_allow_html=True)
-st.markdown('<div class="hero-title fade-in">Dear Hikki,</div>', unsafe_allow_html=True)
+st.markdown('<div class="hero-title fade-in">Dear Hiki,</div>', unsafe_allow_html=True)
 st.markdown('<div class="hero-sub fade-in">Pure white jasmine, traditional grace, and a soul built like a timeless classic.</div>', unsafe_allow_html=True)
 
 st.markdown("""
 <div class="trait-grid fade-in">
     <span class="trait-pill">🤍 Pure White</span>
     <span class="trait-pill">🌼 Malligai & Maruthaani</span>
-    <span class="trait-pill">🏍️ RX 100 & Royal Enfield</span>
+    <span class="trait-pill">🏍️ Royal Enfield</span>
     <span class="trait-pill">🏎️ Car Girl</span>
     <span class="trait-pill">🙏 Lord Murugan</span>
     <span class="trait-pill">🧚 Fairy</span>
@@ -636,11 +636,11 @@ if st.button("Lock In This Wish"):
         <div class="paper-card" style="text-align:center;">
             <p class="serif" style="font-size:1.35rem; color:#1F1E1D; margin-bottom:0.4rem;">Wish sealed for 2026–2027 🤍</p>
             <p class="serif" style="font-style:italic; font-size:1.15rem; color:#7A6D5E;">"{wish}"</p>
-            <p style="font-size:0.84rem; color:#9E8B6F;">May Lord Murugan guide every quiet hope you carry, Hikki.</p>
+            <p style="font-size:0.84rem; color:#9E8B6F;">May Lord Murugan guide every quiet hope you carry, Hiki.</p>
         </div>
         """, unsafe_allow_html=True)
     else:
         st.warning("Type a wish first before sealing it.")
 
-st.markdown('<div class="footer-note">Built for Hikki • Malligai, White & Vintage Grace • 22 • 26</div>', unsafe_allow_html=True)
+st.markdown('<div class="footer-note">Built for Hiki • Malligai, White & Vintage Grace • 22 • 26</div>', unsafe_allow_html=True)
 
