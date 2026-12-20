@@ -564,3 +564,15 @@ st.markdown('<div class="gold-rule"></div>', unsafe_allow_html=True)
 # 5. THREE FROZEN MOMENTS (3.3 COFFEE, CLASSROOM BENCH & STAGE SMILE)
 st.markdown('<div class="section-heading">Moments I Will Never Forget</div>', unsafe_allow_html=True)
 st.markdown('<div class="section-sub">Ordinary days that quietly became my favorite memories</div>', unsafe_allow_html=True)
+
+st.markdown("""
+<div class="march-card">
+    <div class="date-stamp">3 • 3</div>
+    <p class="serif" style="font-style:italic; font-size:1.18rem; color:#4A423A; margin:0.4rem 0;">
+        March 3 — Coffee, sitting side by side, and <b>Kannalane</b> playing in the background.
+    </p>
+    <p style="font-size:0.86rem; color:#8A7F72; margin:0;">
+        Some dates stay etched in memory simply because of how calm and right the moment felt.
+    </p>
+</div>
+""", unsafe_allow_html=True
