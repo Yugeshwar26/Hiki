@@ -386,7 +386,7 @@ if "unlocked" not in st.session_state:
 if not st.session_state.unlocked:
     st.markdown("<br><br><br>", unsafe_allow_html=True)
     st.markdown('<div class="eyebrow fade-in">Private Edition • December 22</div>', unsafe_allow_html=True)
-    st.markdown('<div class="hero-title fade-in">For Hikki</div>', unsafe_allow_html=True)
+    st.markdown('<div class="hero-title fade-in">For Hiki</div>', unsafe_allow_html=True)
     st.markdown('<div class="hero-sub fade-in">A quiet corner built in white, just for your day.</div>', unsafe_allow_html=True)
     st.markdown('<div class="gold-rule"></div>', unsafe_allow_html=True)
 
