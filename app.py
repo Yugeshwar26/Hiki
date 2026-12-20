@@ -6,7 +6,7 @@ import base64
 # PAGE CONFIGURATION
 # ------------------------------------------------------------------
 st.set_page_config(
-    page_title="For Hikki — 22.26",
+    page_title="For Hikii — 22.26",
     page_icon="🤍",
     layout="centered",
     initial_sidebar_state="collapsed"
